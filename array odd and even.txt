@@ -1,0 +1,31 @@
+#include <stdio.h>
+int main(){
+    int n,temp=0;
+    scanf("%d",&n);
+    int arr[n];
+    int odd[n];
+    int even[n];
+    int ind=0,ind1=0;
+    for(int i=0;i<n;i++){
+        scanf("%d",&arr[i]);
+    }
+    for(int i=0;i<n;i++){
+        if(arr[i]%2!=0){
+          odd[ind++]=arr[i];
+          
+        }
+         else {
+             even[ind1++]=arr[i];
+             
+         }
+        
+    }
+       for(int i=0;i<ind;i++){
+        printf("%d",odd[i]);
+}
+printf("\n");
+       for(int i=0;i<ind1;i++){
+        printf("%d",even[i]);
+}
+    return 0;
+}

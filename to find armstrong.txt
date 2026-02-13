@@ -1,0 +1,26 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+#include<math.h>
+int main() {
+    int a,n,count=0,b,sum=0;
+    printf("enter a number");
+    scanf("%d",&a);
+     b=a;
+     n=a;
+
+   while(b>0){
+     
+     b=b/10;
+     count++;}
+   
+     while(a>0){
+         
+     sum=sum+pow((a%10),count);
+         a=a/10;
+         
+     }
+   
+  if(sum==n){ 
+printf("it is armstrong");}
+return 0;
+}

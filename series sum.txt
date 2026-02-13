@@ -1,0 +1,24 @@
+#include<stdio.h>
+    int main(){
+    int num,n,d,sum=0;
+    int count=0;
+    printf("Enter the number :");
+    scanf("%d",&num);
+    printf("Enter the number to print series :");
+    scanf("%d",&n);
+    
+    while(count<n){
+        d=(d*10)+num;
+        printf(" %d ",d);
+        if(count<n-1){
+            printf(" + ");
+        }
+         
+        sum=sum+d;
+        
+        count++;
+        
+    }
+    printf("\n%d",sum);
+    return 0;
+    }

@@ -1,0 +1,20 @@
+#include <stdio.h>
+void main(){
+    int n,next;
+    int curr,prev;
+    curr=1;
+    prev=0;
+    printf("enter no of terms ");
+    scanf("%d",&n);
+    printf("%d %d ",prev,curr);
+    int i=0;
+    while(i<n-2){
+       next=curr+prev;
+      printf("%d ",next);
+       prev=curr;
+       curr=next;
+       
+       i++;
+       
+    }
+}
